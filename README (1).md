@@ -6,10 +6,8 @@ A command-line application that encrypts and decrypts English text using two cla
 
 > **Security note:** These are historical ciphers for learning. They are not suitable for protecting real confidential information.
 
-## Presentation and video
-- **Presentation file:** [`presentation/presentation.pptx`](presentation/presentation.pptx).
-- **Public presentation URL:** _Add after uploading the presentation to a shareable location._
-- **20-minute video URL:** _Still required: record and upload the walkthrough, then paste its public/shareable URL here._
+## Video
+- **20-minute video URL:** (https://drive.google.com/drive/folders/1I8c4j4Eb11dJOLT-7zAKDcK-eYTBof3M?hl=ru)
 
 ## Features
 - Caesar encryption and decryption with a numeric key.
