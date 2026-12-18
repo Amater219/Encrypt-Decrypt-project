@@ -8,7 +8,7 @@ A command-line application that encrypts and decrypts English text using two cla
 > **Security note:** These are historical ciphers for learning. They are not suitable for protecting real confidential information.
 
 ## Video and presentaion
-- **20-minute video URL:** (https://drive.google.com/drive/folders/1I8c4j4Eb11dJOLT-7zAKDcK-eYTBof3M?hl=ru)
+- **20-minute video URL:**[ (https://drive.google.com/drive/folders/1I8c4j4Eb11dJOLT-7zAKDcK-eYTBof3M?hl=ru)](https://drive.google.com/file/d/10tAtYvt_Tlb6oH-pNc9yI8i_L1-tHmg6/view?usp=drive_link)
 - **presentation:** [presentation (3).pptx](https://github.com/user-attachments/files/36531747/presentation.3.pptx)
 
 ## Features
