@@ -9,7 +9,7 @@ A command-line application that encrypts and decrypts English text using two cla
 
 ## Video and presentaion
 - **20-minute video URL:** (https://drive.google.com/drive/folders/1I8c4j4Eb11dJOLT-7zAKDcK-eYTBof3M?hl=ru)
-- [presentation (3).pptx](https://github.com/user-attachments/files/36531747/presentation.3.pptx)
+- **presentation:** [presentation (3).pptx](https://github.com/user-attachments/files/36531747/presentation.3.pptx)
 
 ## Features
 - Caesar encryption and decryption with a numeric key.
